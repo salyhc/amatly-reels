@@ -1,0 +1,6 @@
+"Sugunlar hany?!" (New Year's Eve, 31 Dec 2026), 816 frames = 34.0 s, live https://www.instagram.com/reel/Dhm82JYNxZl/ (posted ~09:57 London = 14:57 Ashgabat, Instagram website, AI label on).
+Files: sugunlar_hany.mp4 (73 MB, 17 Mbit/s), small.mp4 (39 MB), sugunlar_hany_cover.jpg (cov26.py, cover_a). Public folder: amatly-reels commit c621c46 (sugunlar-hany.mp4, sugunlar-hany-cover.jpg).
+Order: tl26.py (cut list) -> hr26.py (sharpen; hr.sh) -> lampfix.py (lamp letters -> checkers in balconyA/B) -> mix.sh (music26.wav) -> render26.py 1 0 408 / 2 408 816 -> join.txt + ffmpeg.
+Sound: real chewing (saladA) and real fireworks (feastA, softA) from the clips instead of made ones; all lines understood by the recogniser.
+Upload of 73 MB on the website took about 3 minutes with a hidden browser pane (yesterday 65 s) - only wait, never press Share twice.
+Yesterday's Reel (Satyjy kim) has 1080p now (720p 2.2 Mbit/s + 1080p 3.1 Mbit/s), so the website route gets 1080p some hours later.

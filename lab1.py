@@ -1,0 +1,2 @@
+exec(open('/home/claude/r26/sndlab.py').read())
+test('doorbell',lambda:doorbell(24,.7),1.8); test('buzz',lambda:buzz(24,1.)); test('clock',lambda:clock(24,60,.5),1.6); test('shutter',lambda:[shutter(F(24),1.4),sfx(F(24),'mechanical-shutter-heavy',.55)]); test('ching',lambda:ching(F(24),.85)); test('ding',lambda:ding(F(24),.85)); test('flaps',lambda:[flap(F(24),.7),flap(F(25),.7)]); test('pass',lambda:pass_(24,.42,.9,.8,-.8,700,220))
