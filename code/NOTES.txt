@@ -5,3 +5,5 @@ HOW    1) city.js + parts.js + scenes.js = 3D set; python3 shot.py SCENE WIDTH S
 OTHER LIGHT   edit the finished day painting ("change only the light..."), then everything stays in place.
 MOVE   move.html + shots.js + mov.py: the paintings are laid over the 3D set and the camera really moves; cars drive, lamps switch on, fountain sparkles, snow falls. ./prep.sh SCENE pictures (distances, masks, plates), python3 mov.py SHOT 1080 2 outdir t0 t1 24 part/parts (about 5 s a frame, 2 workers). Shots so far: fly (air, day to night, 6 s), year (avenue, four lights, 8 s). Small camera moves only (about 15 m on the street, 100 m in the air).
 RULES  cars white, no letters, no flags, no statues, no mosques; marble white, not beige.
+FINAL CLIP  Ashgabat_moving_test.mp4 (14 s, 1080x1920, 24 fps, silent) = shot fly (6 s) + shot year (8 s). Master in master/. Flight: roof and lawn behind the near house are repaired inside move.html (pr.z<1 = only this shot).
+NEXT   characters in front of the moving set are not tested yet (idea: film the character on a plain background with the free seconds, cut out, lay over; or give our still picture as first frame).
