@@ -4,3 +4,10 @@ Order: tl26.py (cut list) -> hr26.py (sharpen; hr.sh) -> lampfix.py (lamp letter
 Sound: real chewing (saladA) and real fireworks (feastA, softA) from the clips instead of made ones; all lines understood by the recogniser.
 Upload of 73 MB on the website took about 3 minutes with a hidden browser pane (yesterday 65 s) - only wait, never press Share twice.
 Yesterday's Reel (Satyjy kim) has 1080p now (720p 2.2 Mbit/s + 1080p 3.1 Mbit/s), so the website route gets 1080p some hours later.
+
+KLING TEST, 31 Dec 2026 (his free account, signed in in the built-in browser; 66 free credits a month, 65 used by my two tests, next about 31 Jan 2027)
+- kling.ai/app -> Generate -> Kling 4.5 Preview, Keyframes: first frame = our drawing (src/talk_2x.png, fly_2x.png), 480p draft 4 credits/s, 1080p 15 credits/s (free account: 3 HD clips a month, watermark, no commercial use). A clip needs 1.5-3 minutes. Multi-Ref (Beta) takes up to 9 pictures.
+- First picture: click "First frame" -> "Upload", catch the file field (patched HTMLInputElement.click), DataTransfer. Page must be 1440 wide (setViewportSize) or the settings are covered. The clip is video.currentSrc after hovering the tile.
+- No Turkmen voice in the voice list; Turkmen in quotation marks + "in the Turkmen language of Ashgabat" works: "Uç, uç!" exact, "Sugunlaryň" heard as "Sugllaryň", "Satdym" as "Sattem". Voices deeper than Google's.
+- Picture: 1080p flight clearly better than Google (camera flies round, goose comes to the lens, city stays solid).
+- cmp26.py makes the "first Google, then Kling" clips.
