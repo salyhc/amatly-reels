@@ -9,7 +9,7 @@ def fill(im,ok,it=12):      # push-pull filling
     for a,b in P[-2::-1]:
         c=cv2.resize(c,(b.shape[1],b.shape[0]),interpolation=cv2.INTER_CUBIC); n=a/np.maximum(b,1e-6)[...,None]; m=np.clip(b*1.0,0,1)[...,None]; c=c*(1-m)+n*m
     return np.clip(c,0,255)
-BORD={'flight':[0,151,190,240,310,430,588,1100,31000]}
+BORD={'flight':[0,151,190,240,310,430,627,1100,31000]}
 def wide(car,L=1.15,Rr=.35,Uu=.35,Dd=.45):   # every car with the place of its painted shadow (sun from the right)
     n,_,st,_=cv2.connectedComponentsWithStats(cv2.dilate(car.astype(np.uint8),np.ones((2,2),np.uint8))); o=cv2.dilate(car.astype(np.uint8),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(7,5)))
     for x,y,w,h,_a in st[1:]:
