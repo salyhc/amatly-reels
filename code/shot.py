@@ -8,7 +8,7 @@ def main(jobs):
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-angle=vulkan','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--disable-gpu-watchdog','--proxy-server=direct://','--proxy-bypass-list=*'])
         for s,w,ss,o in jobs:
-            t=time.time(); g=b.new_page(viewport={'width':400,'height':700}); L=[]; g.on('console',lambda m:L.append(m.text)); g.on('pageerror',lambda e:L.append('ERR '+str(e))); dp=o.endswith('.npy'); g.goto(f'http://127.0.0.1:{port}/page.html?s={s}&w={w}&ss={ss}'+('&depth=1' if dp else '')+('&only=car' if '/car_' in '/'+o else '')+('&nocars=1' if '_nc' in o else ''))
+            t=time.time(); g=b.new_page(viewport={'width':400,'height':700}); L=[]; g.on('console',lambda m:L.append(m.text)); g.on('pageerror',lambda e:L.append('ERR '+str(e))); dp=o.endswith('.npy'); g.goto(f'http://127.0.0.1:{port}/page.html?s={s}&w={w}&ss={ss}'+('&depth=1' if dp else '')+('&ink=1' if '_ink' in o else '')+('&only=car' if '/car_' in '/'+o else '')+('&only=alem' if '/alm_' in '/'+o else '')+('&nocars=1' if '_nc' in o else ''))
             try: g.wait_for_function('window.__done===true',timeout=560000)
             except Exception as e: print('no picture:',str(e)[:80]); print('\n'.join(L[:12])); continue
             if dp:
