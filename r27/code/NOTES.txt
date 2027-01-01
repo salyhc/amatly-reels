@@ -13,3 +13,7 @@ DONE    1 Jan, 11:10 London: Amatly_Merkeze_5_minut.mp4 (78 MB, 13.9 Mbit/s, 106
 LAMP    lamp27.py works from hi0/backB: marks filled with the lamp's own yellow, clean checkers on top, outline and visor untouched.
 CHECKS  recogniser understood all 24 lines in the finished file (also E2, now the dry answer from nightA); no black or frozen pictures; all cars white; no stray letters.
 POST    only after his yes for this Reel. Caption: "Kwartira gözlän düşüner 😅 Dostuňa ugrat 👇" + "Seniň «5 minudyň» näçä çekdi? Teswirlerde ýaz 👇" + usual hashtags, AI label on.
+
+POSTED  1 Jan 2027, 11:31 London = 16:31 Ashgabat, after his "post it now" (11:25): https://www.instagram.com/reel/Dhps6NphO0n/ through Metricool (id 497578576, monthly counter was fresh again, published within 2 minutes). Files: amatly-reels main e9236ad (merkeze-5-minut.mp4, merkeze-5-minut-cover.jpg). Checked live 11:34: 44.25 s, caption, AI label, cover first on the profile; 720p at first (2.0 Mbit/s).
+CAPTION "Kwartira gözlän düşüner 😅 Dostuňa ugrat 👇 / Seniň «5 minudyň» näçä çekdi? Teswirlerde ýaz 👇 / #amatly #türkmenistan #aşgabat #kwartira #degişme"
+VIEWS on the profile at that time: Sugunlar hany 131, Satyjy kim 159, Taksi 195, Goyun yyly 123, Gaz yassyk 174, Ak masyn 125; 21 posts, 6 followers.
