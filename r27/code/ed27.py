@@ -99,7 +99,7 @@ def sT4(k,n,i): return far_('T4',k,n,1.0,1.10)
 def sD1(k,n,i): return film('D1',k,1.22+.03*k/n,540,830,540,830)
 def sE1(k,n,i): return film('E1',k,1.20+.03*k/n,540,830,540,830)
 def sN1(k,n,i): return film('N1',k,1.18+.03*k/n,540,830,540,850)
-def near(sh,k,n,x,y): return film(sh,k,1.94+.07*k/n,x,y,640,720)          # the answer: always the same face in the same place
+def near(sh,k,n,x,y): return film(sh,k,1.96+.06*k/n,x,y,604,720)          # the answer: always the same face in the same place
 def sD2(k,n,i): return near('D2',k,n,802,770)
 def sE2(k,n,i): return near('E2',k,n,798,790)
 def sN2(k,n,i): return near('N2',k,n,846,785)

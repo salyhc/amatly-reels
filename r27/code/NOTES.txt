@@ -8,3 +8,8 @@ BROWSER  names must be exact: button "Generate" (exact) - otherwise "Generate an
 SHARPEN  this machine had no AMX: tools/quant.py makes an 8-bit version of the network (1.5-2 s a picture), hr27.py
 EDIT    tl27.py (cuts, words, labels), ed27.py (pictures), ui27.py (two Amatly screens), year27.py, lamp27.py (clean checkers), music27.py + master27.py (mix.sh), hearmix.py (recogniser on the finished sound), cov27.py, render27.py
 LEFT OVER (good): flyB, alemA, yardB (chicks flap), lampA, backA, endA, nightB, eveB; snowB has a uniform cap under the snow: do not use.
+
+DONE    1 Jan, 11:10 London: Amatly_Merkeze_5_minut.mp4 (78 MB, 13.9 Mbit/s, 1062 pictures, -14.0 LUFS, peak -2.0 dB) + Amatly_Merkeze_5_minut_cover.jpg, sent to him. chk/master_big.mp4 = 122 MB master. Built from part_0/part_1 (render27.py 0 0 531, 1 531 1062), join.txt, music27.wav.
+LAMP    lamp27.py works from hi0/backB: marks filled with the lamp's own yellow, clean checkers on top, outline and visor untouched.
+CHECKS  recogniser understood all 25 lines in the finished file (also E2, now the dry answer from nightA); no black or frozen pictures; all cars white; no stray letters.
+POST    only after his yes for this Reel. Caption: "Kwartira gözlän düşüner 😅 Dostuňa ugrat 👇" + "Seniň «5 minudyň» näçä çekdi? Teswirlerde ýaz 👇" + usual hashtags, AI label on.
