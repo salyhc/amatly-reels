@@ -1,0 +1,1 @@
+cd /home/claude/r2 && TL=tl28 DUR=47 PYTHONPATH=/home/claude/r28:/home/claude/r2 OUT=/home/claude/r28/music28.wav timeout 1500 python3 /home/claude/r28/master28.py 2>&1 | grep -v -i warn > /home/claude/r28/mix.log; grep LUFS /home/claude/r28/mix.log || tail -5 /home/claude/r28/mix.log

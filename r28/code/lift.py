@@ -1,0 +1,2 @@
+# louder or softer, film frame a to b
+lift(t['A2'],t['A4'],1.25); lift(t['P1'],t['C1'],1.25); lift(t['C1'],t['C2'],8.); lift(t['C2'],t['C3'],5.); lift(t['C4'],t['C5'],8.); lift(t['P2'],t['D1'],1.3); lift(t['D2'],t['E1'],7.); lift(t['E1'],t['F1'],.74); lift(t['F1'],t['G1'],1.7); lift(t['G1'],t['P5'],1.35); lift(t['P5'],t['H1'],1.5); lift(t['H2'],t['H3'],2.6); lift(t['H3'],t['I1'],1.6); lift(t['I2'],t['J'],2.2); lift(t['J'],t['K1'],.90); lift(t['K1'],t['K2'],1.6); lift(t['L2'],t['P6'],2.6); lift(t['P6'],t['M1'],1.5); lift(t['M1'],t['M3'],1.75); lift(t['M3'],t['N'],1.2)

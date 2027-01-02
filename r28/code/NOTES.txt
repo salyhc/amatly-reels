@@ -1,0 +1,8 @@
+Reel 28 "Dostuň surata düşürende…" (2 January 2027), 45.5 s, 1080x1920, 24 pictures a second, -14 LUFS, peak -1.9 dB.
+Joke: the friend who cannot take photos. The goose (artist's beret) photographs only his shoes, jacket, watch, glasses, backpack: every photo was an ad. It has sold everything on Amatly. Last joke: the socks, in the three words of the slogan; the toe moves at the very end.
+Places (all new, from his folder Downloads/Ashgabat pictures): Altyn Asyr day, Crossing day, Park alley day, Roof terrace day, Health Path rainbow, Wedding Palace sunset.
+Made with: Google Flow pictures, Google Vids films (202 free seconds), own edit, music, app pages and sounds.
+Caption (checked): Seni şeýle surata düşürýän dostuňa ugrat 😅👇 / Dostuň seni nähili surata düşürýär? Teswirlerde ýaz 👇
+Lessons: crossA frames 112-142 show a yellow taxi: never use. Google's small goose has an empty eye in legs pictures: repaired. ffmpeg's AAC makes a loud click in noisy moments: always encode with -aac_pns 0 -aac_is 0. Real water for the splash comes from legsA/legsB. Real camera shutter: hangB frames 17-22. Cricket sound: 4400 Hz, 4 pulses of 18 ms every 30 ms, with a little air noise.
+Order of work: tl28.py (cut list), hr28.py (sharpen), ed28.py (picture), ui28.py (app pages), music28.py + lift.py, master28.py, mix.sh, render28.py, final.sh, cov28.py, hearmix.py.
+Next idea, already checked: "Soňky bahasy näçe?" (STORY.txt).
