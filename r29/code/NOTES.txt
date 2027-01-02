@@ -1,0 +1,7 @@
+Reel 29 «"Gymmat" diýip gitseň…» (2 January 2027), 48.4 s, 1080x1920, 24 pictures a second, -14 LUFS.
+Joke: the bazaar seller who runs after you with a lower "last price". The goose sells a red velvet armchair for four months: 1000, 500, 100, 50, 10, 5, free. The young man takes it, sells it for 1000 on Amatly with one photo. Last joke: "Amatly näçe?" "Mugt." "Gymmat!"
+Places (his four pictures): Playground day, Roof terrace day, Park alley autumn, Airport sunset, and the avenue from above.
+Made with: Google Flow pictures (Nano Banana 3, 0 credits), Google Vids films, own edit, music, app page, price tag and sounds.
+New: a price tag on a string (tagspr, tag in shots29.py), cars29.py makes every coloured car on the avenue white, the sneeze has the goose's own voice (film pile2A).
+Lessons: first look whether a film file with the same name from an older Reel is still in the branch clips (handA!). GitHub's upload page answers 500 with 12 files / 39 MB: at most 6-8 files. In film(): wait until the "Upload" button is visible before counting buttons.
+Order of work: tl29.py (cut list), hr29.py (sharpen), ed29.py = head+shots29+brand+mid29+tail, ui29.py, music29.py (from m_lib, m_film29 ...), lift29.py, master29.py, mix.sh, render29.py, final.sh, cov29.py, hearmix.py.
