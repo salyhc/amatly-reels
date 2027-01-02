@@ -34,7 +34,8 @@ def last(n):
     return LAST[n]
 @lru_cache(10)
 def FR(n,i):
-    i=max(0,min(int(i),last(n))); p=f'{R}hi/{n}/{i:03d}.jpg'
+    i=max(0,min(int(i),last(n))); p=f'{R}hd/{n}/{i:03d}.jpg'
+    if not os.path.exists(p): p=f'{R}hi/{n}/{i:03d}.jpg'
     if os.path.exists(p): return cv2.cvtColor(cv2.imread(p),cv2.COLOR_BGR2RGB)
     MISS.add((n,i)); return cv2.resize(cv2.cvtColor(raw(n,i),cv2.COLOR_BGR2RGB),(1440,2560),interpolation=cv2.INTER_CUBIC)
 def cam(z,fx,fy,ox=540.,oy=960.,sk=(0,0)):            # everything in 1080x1920: the point fx,fy of the picture sits at ox,oy; never past the edge

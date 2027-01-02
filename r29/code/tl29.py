@@ -1,5 +1,5 @@
 # «"Gymmat" diýip gitseň…»: 24 frames a second, 120 beats a minute = 12 frames a beat.  shot, length, clip (None = a screen), first clip frame
-SH=[('A1',20,'spinA',8),('A2',14,'spinA',28),('A3',25,'spinA',57),('A4',25,'spinA',84),('A5',14,'spinA',109),('A6',40,'spinA',136),
+SH=[('A1',20,'spinA',8),('A2',14,'spinA',28),('A3',25,'spinA',57),('A4',25,'spinA',84),('A5',6,'spinA',109),('A6',48,'spinA',128),
     ('B1',36,'teaB',22),('B2',14,'teaB',62),('B3',17,'roof2A',22),('B4',15,'roof2A',47),('B5',33,'roof2A',63),('B6',32,'roof2A',127),('B7',24,'roof2A',166),
     ('B8',26,'railB',1),('B9',36,'railB',57),('B10',56,'glideA',25),
     ('C1',30,'pile2A',26),('C2',24,'pile2A',63),('C3',13,'hundredB',29),('C4',33,'hundredB',50),('C5',24,'runA',29),('C6',12,'runA',61),('C7',24,'runA',90),
@@ -7,7 +7,7 @@ SH=[('A1',20,'spinA',8),('A2',14,'spinA',28),('A3',25,'spinA',57),('A4',25,'spin
     ('E1',24,'bossB',1),('E2',15,'bossB',36),('E3',30,'bossB',69),('E4',22,'bossB',105),('E5',19,'chaseA',29),('E6',18,'chaseB',53),
     ('G1',11,'snapA',10),('G2',13,'snapA',47),('G3',13,'snapA',67),('G4',15,'snapA',93),('H',42,'handA',0),
     ('I1',38,'moversA',16),('I2',22,'moversA',82),('I3',13,'moversA',110),('I4',27,'moversA',133),('N',54,None,0)]
-SP={'A2':2.,'A5':2.}                                            # the carousel turns twice as fast while nobody speaks
+SP={}
 T={}; STR={}; T0={}; n=0
 for s,l,_,_ in SH: T0[s]=n; n+=l
 END=n; T0['end']=n; LN={s:l for s,l,_,_ in SH}; CL={s:(c,a) for s,_,c,a in SH}
